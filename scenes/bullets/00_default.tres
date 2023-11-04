@@ -17,4 +17,4 @@ fill_to = Vector2(0, 0.5)
 [resource]
 script = ExtResource("1_2vw3h")
 texture = SubResource("GradientTexture2D_av24e")
-collision_radius = 7.0
+collision_radius = 3.0
